@@ -2,7 +2,7 @@
 
 * Class Classification: "@class":"org.timeit.apps.core.Msg"
 * Destination: "destination":"[host].controller"
-* Param0 (Action);            '"param0":"AU.SHADE", ' +
+* Param0 (Action): "param0":"[UseCase Group e.g. 'AU' (Actor Unit)].[UseCase e.g. 'SHADE']
             '"paramX":{"direction":"CLOSE",' +
                         '"destination":"B6.CLIMATE.UNIT.SHADE.RIGHT",' +
                         '"destinationcmd":"startLeft",' +
